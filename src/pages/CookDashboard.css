@@ -1,0 +1,701 @@
+
+/* =================================
+   HOMEFEAST - COOK DASHBOARD
+   Cream & Orange Theme
+================================= */
+
+.cook-dashboard {
+  min-height: 100vh;
+  display: flex;
+  background: #fffaf4;
+  color: #3b2b22;
+  font-family: inherit;
+}
+
+/* SIDEBAR */
+
+.cook-sidebar {
+  width: 250px;
+  min-width: 250px;
+  min-height: 100vh;
+  padding: 35px 22px;
+  background: #fff3e6;
+  border-right: 1px solid #f1dfce;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.cook-sidebar h2 {
+  color: #e87524;
+  font-size: 27px;
+  margin-bottom: 5px;
+}
+
+.cook-sidebar > p {
+  color: #a17b60;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 45px;
+}
+
+.cook-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cook-sidebar nav a {
+  display: block;
+  padding: 13px 15px;
+  border-radius: 9px;
+  text-decoration: none;
+  color: #765d4c;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.cook-sidebar nav a:hover {
+  background: #ffe4cc;
+  color: #d96619;
+}
+
+.cook-sidebar > button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 45px;
+  border: 1px solid #e8cbb2;
+  border-radius: 9px;
+  color: #9a542b;
+  background: #fffaf4;
+  cursor: pointer;
+}
+
+/* MAIN CONTENT */
+
+.cook-main {
+  flex: 1;
+  min-width: 0;
+  padding: 40px;
+}
+
+.cook-main > header {
+  padding: 30px;
+  margin-bottom: 35px;
+  border: 1px solid #f0dfce;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #fff0df, #fffaf4);
+}
+
+.cook-main > header > p:first-child {
+  color: #df742e;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.cook-main > header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #38291f;
+}
+
+.cook-main > header > p:last-child {
+  color: #8b7565;
+  font-size: 14px;
+}
+
+/* SECTION HEADINGS */
+
+.cook-main section {
+  margin-bottom: 40px;
+}
+
+.cook-main section > h2,
+.cook-section-heading h2 {
+  font-size: 23px;
+  color: #38291f;
+  margin-bottom: 10px;
+}
+
+.cook-main section > p,
+.cook-section-heading p {
+  color: #8b7565;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* DASHBOARD STATS */
+
+.cook-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.cook-stats > div {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #f0dfce;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(100, 60, 25, 0.05);
+}
+
+.cook-stats h3 {
+  color: #927b68;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.cook-stats p {
+  color: #e87524;
+  font-size: 29px;
+  font-weight: bold;
+}
+
+/* =================================
+   MY MEALS SECTION
+================================= */
+
+.cook-meals-section {
+  padding: 28px;
+  background: #fff6ed;
+  border: 1px solid #f0dfce;
+  border-radius: 18px;
+}
+
+.cook-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+/* ADD / EDIT FORM */
+
+.cook-meal-form {
+  max-width: 760px;
+  padding: 27px;
+  margin: 25px 0 40px;
+  background: #ffffff;
+  border: 1px solid #f0dfce;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(100, 60, 25, 0.05);
+}
+
+.cook-meal-form h3 {
+  color: #d96d25;
+  font-size: 19px;
+  margin-bottom: 24px;
+}
+
+.cook-meal-form label {
+  display: block;
+  color: #604735;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 18px 0 9px;
+}
+
+.cook-meal-form input,
+.cook-meal-form textarea,
+.cook-meal-form select {
+  display: block;
+  width: 100%;
+  padding: 13px 14px;
+  background: #fffaf5;
+  color: #463326;
+  border: 1px solid #ead8c7;
+  border-radius: 9px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.cook-meal-form input:focus,
+.cook-meal-form textarea:focus,
+.cook-meal-form select:focus {
+  border-color: #e87524;
+  box-shadow: 0 0 0 3px rgba(232, 117, 36, 0.12);
+}
+
+.cook-meal-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.cook-meal-form select option {
+  background: #fffaf5;
+  color: #463326;
+}
+
+.cook-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.cook-form-actions button {
+  padding: 13px 23px;
+  background: #e87524;
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cook-form-actions button:hover {
+  background: #ca5f17;
+  transform: translateY(-2px);
+}
+
+.cook-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.cook-form-actions .cook-cancel-btn {
+  background: #f1e6dc;
+  color: #765d4c;
+}
+
+.cook-form-actions .cook-cancel-btn:hover {
+  background: #e9d7c6;
+}
+
+/* MEAL LIST */
+
+.cook-meal-list > h3 {
+  font-size: 19px;
+  color: #38291f;
+  margin-bottom: 22px;
+}
+
+.cook-empty-message {
+  padding: 30px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px dashed #e5c8ad;
+  border-radius: 12px;
+  color: #927b68;
+}
+
+.cook-meal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* MEAL CARD */
+
+.cook-meal-card {
+  min-width: 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #f0dfce;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(100, 60, 25, 0.05);
+  transition: 0.3s;
+}
+
+.cook-meal-card:hover {
+  transform: translateY(-4px);
+  border-color: #e9a16b;
+  box-shadow: 0 12px 28px rgba(100, 60, 25, 0.10);
+}
+
+.cook-meal-card > img,
+.cook-meal-placeholder {
+  width: 100%;
+  height: 190px;
+  display: block;
+  object-fit: cover;
+}
+
+.cook-meal-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff0df;
+  color: #a17b60;
+  font-size: 14px;
+}
+
+.cook-meal-card-content {
+  padding: 20px;
+}
+
+.cook-meal-category {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  color: #cf681f;
+  background: #fff0e2;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.cook-meal-card-content h4 {
+  color: #38291f;
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 13px 0 9px;
+  overflow-wrap: break-word;
+}
+
+.cook-meal-card-content > p {
+  color: #8b7565;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 42px;
+  margin-bottom: 13px;
+  overflow-wrap: break-word;
+}
+
+.cook-meal-card-content > h3 {
+  color: #e87524;
+  font-size: 22px;
+  margin-bottom: 14px;
+}
+
+/* AVAILABILITY */
+
+.cook-available,
+.cook-unavailable {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.cook-available {
+  color: #278052;
+  background: #e7f6eb;
+}
+
+.cook-unavailable {
+  color: #c34b42;
+  background: #fff0ed;
+}
+
+/* MEAL ACTION BUTTONS */
+
+.cook-meal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.cook-meal-actions button {
+  padding: 9px 12px;
+  background: #fff4e9;
+  color: #87522f;
+  border: 1px solid #ecd6c1;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cook-meal-actions button:hover {
+  background: #ffe4cc;
+  border-color: #e87524;
+}
+
+.cook-meal-actions .cook-delete-btn {
+  color: #c34b42;
+  border-color: #f0cfca;
+  background: #fff5f3;
+}
+
+.cook-meal-actions .cook-delete-btn:hover {
+  background: #ffe5e0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .cook-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cook-meal-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .cook-dashboard {
+    flex-direction: column;
+  }
+
+  .cook-sidebar {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: auto;
+    position: static;
+  }
+
+  .cook-sidebar nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cook-sidebar > p {
+    margin-bottom: 20px;
+  }
+
+  .cook-sidebar > button {
+    margin-top: 20px;
+  }
+
+  .cook-main {
+    padding: 22px 15px;
+  }
+
+  .cook-main > header {
+    padding: 23px;
+  }
+
+  .cook-main > header h1 {
+    font-size: 26px;
+  }
+
+  .cook-meals-section {
+    padding: 18px;
+  }
+
+  .cook-meal-form {
+    padding: 19px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cook-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .cook-stats > div {
+    padding: 16px;
+  }
+
+  .cook-stats p {
+    font-size: 23px;
+  }
+
+  .cook-sidebar nav {
+    grid-template-columns: 1fr;
+  }
+
+  .cook-form-actions {
+    flex-direction: column;
+  }
+
+  .cook-form-actions button {
+    width: 100%;
+  }
+
+  .cook-meal-actions button {
+    flex: 1 1 auto;
+  }
+}
+
+/* =================================
+   HOMEFEAST COOK DASHBOARD
+   BEIGE + ORANGE THEME
+================================= */
+
+.cook-dashboard {
+  background: #F8F0E5;
+}
+
+/* Orange sidebar */
+.cook-sidebar {
+  background: #C65D32;
+  border: none;
+  box-shadow: 5px 0 20px rgba(198, 93, 50, 0.12);
+}
+
+.cook-sidebar h2 {
+  color: #FFF8EF;
+}
+
+.cook-sidebar > p {
+  color: #FFE0C8;
+}
+
+.cook-sidebar nav a {
+  color: #FFF4E9;
+  border-radius: 10px;
+}
+
+.cook-sidebar nav a:hover,
+.cook-sidebar nav a.active {
+  background: #F5DCC5;
+  color: #9E4528;
+}
+
+.cook-sidebar > button {
+  background: transparent;
+  color: white;
+  border-color: #F5C5A7;
+}
+
+.cook-sidebar > button:hover {
+  background: #A84927;
+}
+
+/* Welcome header */
+.cook-main > header {
+  background: linear-gradient(120deg, #F4DCC5, #F9EBDD);
+  border: 1px solid #EBC9AA;
+  border-left: 6px solid #E87524;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(120, 75, 40, 0.08);
+  padding: 30px;
+}
+
+.cook-main > header h1 {
+  color: #713D28;
+  font-size: clamp(32px, 3.5vw, 44px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 10px 0;
+}
+
+.cook-main > header > p:first-child {
+  color: #C65D32;
+  font-weight: 700;
+}
+
+.cook-main > header > p:last-child {
+  color: #805B46;
+  font-size: 15px;
+}
+
+/* Stats cards */
+.cook-stats > div {
+  background: #FFFFFF;
+  border: 1px solid #EEDCCB;
+  border-bottom: 4px solid #E87524;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(120, 75, 40, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cook-stats > div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(120, 75, 40, 0.12);
+}
+
+.cook-stats h3 {
+  color: #9A6548;
+}
+
+.cook-stats p {
+  color: #C65D32;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+/* Main content sections */
+.cook-meals-section {
+  background: #FFFFFF;
+  border: 1px solid #EEDCCB;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(120, 75, 40, 0.05);
+}
+
+/* Meal form */
+.cook-meal-form {
+  background: #FBF3E9;
+  border: 1px solid #EBD6C2;
+  border-radius: 15px;
+}
+
+.cook-meal-form h3 {
+  color: #8E4B2E;
+}
+
+/* Primary buttons */
+.cook-form-actions button:not(.cook-cancel-btn) {
+  background: #E87524;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 9px;
+  font-weight: 700;
+}
+
+.cook-form-actions button:not(.cook-cancel-btn):hover {
+  background: #C65D32;
+}
+
+/* Meal cards */
+.cook-meal-card {
+  background: #FFFFFF;
+  border: 1px solid #EEDCCB;
+  border-radius: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cook-meal-card:hover {
+  transform: translateY(-4px);
+  border-color: #E87524;
+  box-shadow: 0 10px 22px rgba(120, 75, 40, 0.1);
+}
+
+.cook-meal-category {
+  background: #FCE5D2;
+  color: #B6532D;
+}
+
+.cook-meal-card-content h4 {
+  color: #713D28;
+}
+
+.cook-meal-card-content > h3 {
+  color: #E87524;
+}
+
+/* Meal action buttons */
+.cook-meal-actions button {
+  background: #F9EBDD;
+  color: #9E4D2D;
+  border: 1px solid #EBD6C2;
+  border-radius: 8px;
+}
+
+.cook-meal-actions button:hover {
+  background: #F5DCC5;
+  border-color: #E87524;
+}
+
+/* Cancel button */
+.cook-cancel-btn {
+  background: #F0E3D5;
+  color: #805B46;
+}
+
+/* Responsive welcome heading */
+@media (max-width: 768px) {
+  .cook-main > header {
+    padding: 22px;
+  }
+
+  .cook-main > header h1 {
+    font-size: 30px;
+  }
+}
+

@@ -1,0 +1,340 @@
+
+.cook-register-page {
+  min-height: 90vh;
+  padding: 45px 25px;
+  background: #fff8f1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cook-register-layout {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 750px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  background: #fff;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(70, 40, 20, 0.12);
+}
+
+/* LEFT VISUAL SECTION */
+
+.cook-register-visual {
+  position: relative;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(30, 20, 13, 0.25),
+      rgba(30, 20, 13, 0.88)
+    ),
+    url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85');
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  color: white;
+}
+
+.cook-visual-overlay {
+  padding: 55px 42px;
+  width: 100%;
+}
+
+.cook-visual-tag {
+  display: inline-block;
+  color: #ffd3a6;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.cook-visual-overlay h1 {
+  font-size: 43px;
+  line-height: 1.2;
+  margin: 0 0 22px;
+  font-weight: 800;
+  color: white;
+}
+
+.cook-visual-overlay h1 span {
+  color: #ffb36b;
+}
+
+.cook-visual-overlay p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #f3e9df;
+  max-width: 380px;
+  margin-bottom: 28px;
+}
+
+.cook-visual-points {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cook-visual-points div {
+  font-size: 13px;
+  color: #fff8ef;
+  font-weight: 600;
+}
+
+.cook-visual-footer {
+  margin-top: 55px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.25);
+  font-size: 12px;
+  color: #ffd3a6;
+}
+
+/* RIGHT FORM SECTION */
+
+.cook-register-container {
+  width: 100%;
+  padding: 48px 45px;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.cook-register-header {
+  margin-bottom: 32px;
+}
+
+.cook-register-header span {
+  color: #e87524;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.cook-register-header h2 {
+  font-size: 29px;
+  color: #30251e;
+  margin: 12px 0;
+  font-weight: 800;
+}
+
+.cook-register-header p {
+  color: #958477;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.cook-register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.cook-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+.cook-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cook-field label {
+  color: #493a30;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cook-field input,
+.cook-field textarea,
+.cook-field select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #eee2d8;
+  border-radius: 10px;
+  outline: none;
+  background: #fffdfb;
+  color: #493a30;
+  font-size: 12px;
+  font-family: inherit;
+  box-sizing: border-box;
+  transition: 0.25s;
+}
+
+.cook-field input:focus,
+.cook-field textarea:focus,
+.cook-field select:focus {
+  border-color: #e87524;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(232, 117, 36, 0.10);
+}
+
+.cook-field textarea {
+  resize: vertical;
+}
+
+.cook-register-form button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(100deg, #e87524, #f49b4c);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cook-register-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 22px rgba(232, 117, 36, 0.25);
+}
+
+.cook-register-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.cook-form-message {
+  color: #c13b2a;
+  font-size: 12px;
+  background: #fff0ed;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.cook-login-note {
+  text-align: center;
+  color: #958477;
+  font-size: 12px;
+  margin: 0;
+}
+
+.cook-login-note a {
+  color: #e87524;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cook-login-note a:hover {
+  text-decoration: underline;
+}
+
+/* SUCCESS SECTION */
+
+.cook-success {
+  text-align: center;
+  padding: 40px 15px;
+}
+
+.success-icon {
+  width: 65px;
+  height: 65px;
+  background: #e7f8eb;
+  color: #26934a;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 20px;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.cook-success h2 {
+  color: #30251e;
+  font-size: 26px;
+}
+
+.cook-success p {
+  color: #958477;
+}
+
+.cook-success span {
+  display: block;
+  background: #fff4e8;
+  color: #d87526;
+  padding: 12px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 20px 0;
+}
+
+.cook-success a {
+  display: inline-block;
+  color: white;
+  background: #e87524;
+  padding: 12px 25px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .cook-register-layout {
+    grid-template-columns: 1fr;
+    max-width: 650px;
+  }
+
+  .cook-register-visual {
+    min-height: 400px;
+  }
+
+  .cook-visual-overlay {
+    padding: 40px 30px;
+  }
+
+  .cook-visual-overlay h1 {
+    font-size: 35px;
+  }
+
+  .cook-visual-footer {
+    margin-top: 30px;
+  }
+
+  .cook-register-container {
+    padding: 40px 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cook-register-page {
+    padding: 20px 12px;
+  }
+
+  .cook-register-visual {
+    min-height: 350px;
+  }
+
+  .cook-visual-overlay {
+    padding: 30px 22px;
+  }
+
+  .cook-visual-overlay h1 {
+    font-size: 30px;
+  }
+
+  .cook-register-container {
+    padding: 30px 20px;
+  }
+
+  .cook-register-header h2 {
+    font-size: 24px;
+  }
+
+  .cook-form-grid {
+    grid-template-columns: 1fr;
+  }
+}

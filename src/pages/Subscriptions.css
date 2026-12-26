@@ -1,0 +1,2918 @@
+
+/* =========================================
+   HOMEFEAST SUBSCRIPTIONS - SHARED THEME
+========================================= */
+
+.subscriptions-page,
+.subscriptions-page *,
+.my-subscriptions-page,
+.my-subscriptions-page * {
+  box-sizing: border-box;
+}
+
+.subscriptions-page {
+  min-height: 100vh;
+  background: #fffaf5;
+  color: #30251f;
+  padding-bottom: 70px;
+}
+
+.subscriptions-page button,
+.my-subscriptions-page button {
+  font-family: inherit;
+}
+
+/* =========================================
+   EXPLORE HERO
+========================================= */
+
+.subscription-hero {
+  min-height: 440px;
+  padding: 65px max(7%, 30px);
+  background: linear-gradient(110deg, #fff0e2 0%, #fff8f0 55%, #f9dfc9 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  overflow: hidden;
+}
+
+.subscription-hero-content {
+  max-width: 580px;
+}
+
+.subscription-tag {
+  display: inline-block;
+  color: #df7028;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.subscription-hero h1 {
+  font-size: clamp(43px, 6vw, 70px);
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+  font-weight: 850;
+  margin: 0 0 20px;
+}
+
+.subscription-hero h1 span {
+  color: #e87524;
+}
+
+.subscription-hero-content > p {
+  color: #75685e;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 480px;
+  margin: 0 0 27px;
+}
+
+.hero-explore-button {
+  border: none;
+  background: #e87524;
+  color: white;
+  padding: 15px 23px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.hero-explore-button:hover {
+  background: #c95c13;
+  transform: translateY(-2px);
+}
+
+.hero-explore-button span {
+  margin-left: 10px;
+}
+
+.subscription-hero-art {
+  position: relative;
+  flex: 0 0 370px;
+  height: 310px;
+  display: grid;
+  place-items: center;
+}
+
+.hero-food-circle {
+  width: 245px;
+  height: 245px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #f5c69f, #e87524);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 25px 55px rgba(174, 89, 34, 0.2);
+  transform: rotate(-8deg);
+}
+
+.hero-food-circle span {
+  font-size: 135px;
+  transform: rotate(8deg);
+}
+
+.hero-food-note {
+  position: absolute;
+  background: white;
+  color: #8d4c24;
+  border-radius: 30px;
+  padding: 12px 17px;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 8px 25px rgba(85, 50, 25, 0.09);
+}
+
+.note-one {
+  top: 30px;
+  right: 0;
+}
+
+.note-two {
+  bottom: 32px;
+  left: 0;
+}
+
+.hero-decoration {
+  position: absolute;
+  color: #e87524;
+  font-size: 32px;
+}
+
+.decoration-one {
+  top: 0;
+  left: 35px;
+}
+
+.decoration-two {
+  bottom: 8px;
+  right: 28px;
+}
+
+/* =========================================
+   PLANS
+========================================= */
+
+.plans-section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 25px 65px;
+}
+
+.plans-heading,
+.builder-heading,
+.benefits-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.plans-heading > span,
+.builder-heading > span,
+.benefits-heading > span {
+  color: #e87524;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.plans-heading h2,
+.builder-heading h2,
+.benefits-heading h2 {
+  color: #30251f;
+  font-size: clamp(28px, 4vw, 40px);
+  letter-spacing: -1px;
+  margin: 12px 0;
+}
+
+.plans-heading p,
+.builder-heading p {
+  color: #81746a;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 auto;
+  max-width: 650px;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+}
+
+.plan-card {
+  position: relative;
+  background: white;
+  border: 1px solid #f0e4da;
+  border-radius: 20px;
+  padding: 32px 27px 27px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 30px rgba(70, 45, 20, 0.045);
+  transition: 0.25s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 38px rgba(70, 45, 20, 0.10);
+}
+
+.plan-card.popular-plan {
+  border: 2px solid #e87524;
+  background: #fffdfb;
+}
+
+.plan-card.selected-plan {
+  outline: 3px solid rgba(232, 117, 36, 0.17);
+  border-color: #e87524;
+}
+
+.popular-label {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #e87524;
+  color: white;
+  border-radius: 30px;
+  padding: 7px 17px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.plan-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  background: #fff0e3;
+  border-radius: 15px;
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.plan-card h3 {
+  font-size: 23px;
+  margin: 0 0 8px;
+}
+
+.plan-description {
+  color: #81746a;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 44px;
+  margin: 0;
+}
+
+.plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin: 24px 0;
+}
+
+.plan-price span {
+  font-size: 37px;
+  color: #30251f;
+  font-weight: 850;
+  letter-spacing: -1px;
+}
+
+.plan-price small {
+  color: #8b7c70;
+  font-size: 12px;
+}
+
+.plan-divider {
+  height: 1px;
+  background: #eee4dc;
+  margin-bottom: 22px;
+}
+
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+  flex: 1;
+}
+
+.plan-card li {
+  color: #65584e;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  padding-left: 23px;
+  position: relative;
+}
+
+.plan-card li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #e87524;
+  font-weight: 900;
+}
+
+.subscribe-button {
+  width: 100%;
+  background: white;
+  color: #e87524;
+  border: 1px solid #e87524;
+  padding: 14px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.subscribe-button:hover,
+.popular-plan .subscribe-button {
+  background: #e87524;
+  color: white;
+}
+
+.subscribe-button:hover {
+  transform: translateY(-2px);
+}
+
+.plans-bottom-note {
+  max-width: 760px;
+  margin: 35px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.plans-bottom-note span {
+  color: #e87524;
+  font-size: 23px;
+}
+
+.plans-bottom-note p {
+  color: #81746a;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   SUBSCRIPTION BUILDER
+========================================= */
+
+.subscription-builder {
+  background: #fff2e7;
+  padding: 75px 20px;
+}
+
+.builder-heading {
+  margin-bottom: 35px;
+}
+
+.subscription-container {
+  max-width: 1100px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border: 1px solid #f1e1d3;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(83, 48, 22, 0.055);
+}
+
+.subscription-progress {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  position: relative;
+  margin-bottom: 42px;
+}
+
+.progress-step {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.progress-step::before {
+  content: "";
+  height: 2px;
+  background: #eadfd5;
+  position: absolute;
+  top: 19px;
+  left: -50%;
+  width: 100%;
+  z-index: -1;
+}
+
+.progress-step:first-child::before {
+  display: none;
+}
+
+.progress-step span {
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: auto;
+  background: #f2eae3;
+  color: #89796d;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.progress-step.active span {
+  background: #e87524;
+  color: white;
+  box-shadow: 0 0 0 5px #fff0e3;
+}
+
+.progress-step p {
+  color: #95867b;
+  font-size: 12px;
+  margin: 11px 0 0;
+  font-weight: 600;
+}
+
+.progress-step.active p {
+  color: #bd5d1c;
+}
+
+.subscription-message {
+  background: #fff0e4;
+  color: #a64e16;
+  border: 1px solid #f4d9c2;
+  border-radius: 9px;
+  padding: 14px 17px;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.subscription-section {
+  padding-top: 5px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-title > span {
+  color: #e87524;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.section-title h2 {
+  color: #30251f;
+  font-size: clamp(24px, 3vw, 32px);
+  margin: 10px 0;
+}
+
+.section-title p {
+  color: #81746a;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.builder-selected-plan {
+  max-width: 520px;
+  margin: 30px auto;
+  background: #fff8f2;
+  border: 1px solid #f1dfd0;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.builder-plan-icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #ffead8;
+  font-size: 27px;
+}
+
+.builder-selected-plan small,
+.review-plan-highlight small {
+  color: #d16a26;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.builder-selected-plan h3,
+.review-plan-highlight h3 {
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+.builder-selected-plan p,
+.review-plan-highlight p {
+  color: #81746a;
+  margin: 0;
+  font-size: 12px;
+}
+
+.selected-check {
+  margin-left: auto;
+  color: #25834a;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.builder-empty-text {
+  color: #81746a;
+  font-size: 14px;
+  text-align: center;
+  width: 100%;
+}
+
+.subscription-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 32px;
+}
+
+.subscription-primary-btn,
+.subscription-secondary-btn {
+  border-radius: 9px;
+  padding: 14px 23px;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.subscription-primary-btn {
+  background: #e87524;
+  color: white;
+  border: 1px solid #e87524;
+}
+
+.subscription-primary-btn:hover {
+  background: #c95c13;
+  transform: translateY(-2px);
+}
+
+.subscription-primary-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.subscription-secondary-btn {
+  background: white;
+  color: #9c592e;
+  border: 1px solid #e6d4c5;
+}
+
+.subscription-secondary-btn:hover {
+  background: #fff4eb;
+  border-color: #e87524;
+}
+
+.subscription-loading {
+  text-align: center;
+  padding: 35px;
+  color: #81746a;
+}
+
+.subscription-empty-state {
+  text-align: center;
+  padding: 35px 20px;
+  background: #fff9f4;
+  border: 1px dashed #e9cbb3;
+  border-radius: 14px;
+}
+
+.subscription-empty-state > span {
+  font-size: 40px;
+}
+
+.subscription-empty-state h3 {
+  margin: 10px 0;
+}
+
+.subscription-empty-state p {
+  color: #81746a;
+  font-size: 13px;
+}
+
+/* =========================================
+   COOK CARDS
+========================================= */
+
+.cooks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.cook-option {
+  background: #fffaf6;
+  border: 1px solid #f0e3d8;
+  border-radius: 16px;
+  padding: 25px 19px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.cook-option:hover {
+  transform: translateY(-5px);
+  border-color: #e87524;
+  box-shadow: 0 12px 25px rgba(78, 48, 25, 0.07);
+}
+
+.cook-option.selected {
+  border: 2px solid #e87524;
+  background: #fff3e9;
+}
+
+.cook-avatar {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  margin: 0 auto 14px;
+  background: #fbe0ca;
+  color: #b85b20;
+  display: grid;
+  place-items: center;
+  font-size: 29px;
+  font-weight: 800;
+}
+
+.cook-card-label {
+  color: #df7028;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.cook-option h3 {
+  font-size: 17px;
+  margin: 9px 0 5px;
+}
+
+.cook-option p {
+  color: #81746a;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.cook-option .cook-owner-name {
+  margin: 0;
+  color: #5e5147;
+}
+
+.cook-option .cook-location {
+  margin: 10px 0;
+  color: #b56835;
+  font-weight: 600;
+}
+
+.cook-description {
+  min-height: 40px;
+}
+
+.cook-select-button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 13px;
+  background: white;
+  border: 1px solid #e87524;
+  border-radius: 8px;
+  color: #d66a20;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.cook-option.selected .cook-select-button {
+  background: #e87524;
+  color: white;
+}
+
+/* =========================================
+   DAILY MEAL CARDS
+========================================= */
+
+.selected-cook-info {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #fff4e9;
+  border: 1px solid #f1dfd0;
+  padding: 15px 18px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.selected-cook-info > span:first-child {
+  font-size: 27px;
+}
+
+.selected-cook-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.selected-cook-info small {
+  color: #d16a26;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.selected-cook-info strong {
+  font-size: 14px;
+}
+
+.cook-info-location {
+  margin-left: auto;
+  color: #81746a;
+  font-size: 12px;
+}
+
+.daily-meals-list {
+  display: grid;
+  gap: 22px;
+}
+
+.daily-meal-card {
+  background: #fffdfb;
+  border: 1px solid #f0e5dc;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.day-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.day-heading > div > span {
+  color: #d16a26;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.day-heading h3 {
+  font-size: 19px;
+  margin: 5px 0 0;
+}
+
+.day-selected-count {
+  color: #b56531;
+  font-size: 11px;
+  font-weight: 700;
+  background: #fff0e4;
+  border-radius: 30px;
+  padding: 7px 12px;
+}
+
+.meals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+  gap: 16px;
+}
+
+.meal-choice {
+  overflow: hidden;
+  border: 1px solid #eee1d7;
+  border-radius: 13px;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.meal-choice:hover {
+  transform: translateY(-4px);
+  border-color: #e87524;
+  box-shadow: 0 8px 20px rgba(70, 45, 20, 0.08);
+}
+
+.meal-choice.selected {
+  border: 2px solid #e87524;
+  background: #fff7f0;
+}
+
+.meal-choice img,
+.meal-image-placeholder {
+  width: 100%;
+  height: 135px;
+  object-fit: cover;
+  display: block;
+}
+
+.meal-image-placeholder {
+  display: grid;
+  place-items: center;
+  background: #fff0e3;
+  font-size: 45px;
+}
+
+.meal-choice-content {
+  padding: 13px;
+}
+
+.meal-choice h4 {
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+.meal-choice p {
+  color: #897c71;
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.meal-choice-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.meal-choice-bottom strong {
+  color: #d96c25;
+  font-size: 14px;
+}
+
+.meal-choice-bottom span {
+  color: #9b572b;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+/* =========================================
+   REVIEW
+========================================= */
+
+.subscription-review-card {
+  max-width: 750px;
+  margin: auto;
+  padding: 25px;
+  background: #fffdfb;
+  border: 1px solid #efdfd2;
+  border-radius: 16px;
+}
+
+.review-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f0e5dc;
+}
+
+.review-top > span:first-child {
+  color: #d16a26;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+}
+
+.review-ready {
+  color: #32804a;
+  background: #eaf5ec;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.review-plan-highlight {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 23px 0;
+  border-bottom: 1px solid #f0e5dc;
+}
+
+.review-plan-highlight > strong {
+  margin-left: auto;
+  font-size: 21px;
+}
+
+.review-cook-block {
+  padding: 20px 0;
+  border-bottom: 1px solid #f0e5dc;
+}
+
+.review-cook-block > span {
+  color: #d16a26;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.review-cook-block h3 {
+  margin: 9px 0 5px;
+  font-size: 16px;
+}
+
+.review-cook-block p {
+  color: #81746a;
+  font-size: 12px;
+  margin: 0;
+}
+
+.review-meals {
+  padding-top: 20px;
+}
+
+.review-meals h3 {
+  font-size: 16px;
+  margin: 0 0 12px;
+}
+
+.review-meal-row,
+.review-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #f1e7df;
+  flex-wrap: wrap;
+}
+
+.review-day {
+  color: #8b7b6e;
+  font-size: 12px;
+}
+
+.review-meal-row strong {
+  font-size: 13px;
+}
+
+.review-meal-price {
+  color: #d66a20;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.review-total {
+  margin-top: 15px;
+  border-bottom: none;
+}
+
+.review-total span {
+  color: #81746a;
+  font-size: 13px;
+}
+
+.review-total strong {
+  font-size: 23px;
+}
+
+.review-note {
+  padding: 14px;
+  border-radius: 9px;
+  background: #fff0e3;
+  color: #985222;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.subscription-benefits {
+  max-width: 1150px;
+  padding: 65px 24px 20px;
+  margin: auto;
+}
+
+.benefits-heading {
+  margin-bottom: 32px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.benefit-card {
+  padding: 27px 23px;
+  text-align: center;
+  background: white;
+  border: 1px solid #f0e3d8;
+  border-radius: 15px;
+}
+
+.benefit-card > span {
+  font-size: 34px;
+}
+
+.benefit-card h3 {
+  font-size: 16px;
+  margin: 14px 0 8px;
+}
+
+.benefit-card p {
+  color: #81746a;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =========================================
+   MY SUBSCRIPTIONS PAGE
+========================================= */
+
+.my-subscriptions-page {
+  min-height: 100vh;
+  padding-bottom: 70px;
+  background: #fffaf5;
+  color: #30251f;
+}
+
+.my-subscriptions-hero {
+  min-height: 330px;
+  padding: 55px max(7%, 30px);
+  background: linear-gradient(110deg, #fff0e2, #fff8f0 60%, #f8dfc9);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  overflow: hidden;
+}
+
+.my-subscriptions-hero-content {
+  max-width: 570px;
+}
+
+.my-subscriptions-tag {
+  color: #df7028;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.my-subscriptions-hero h1 {
+  color: #30251f;
+  font-size: clamp(38px, 5vw, 57px);
+  letter-spacing: -2px;
+  line-height: 1.12;
+  margin: 14px 0;
+}
+
+.my-subscriptions-hero h1 span {
+  color: #e87524;
+}
+
+.my-subscriptions-hero-content p {
+  max-width: 480px;
+  color: #75685e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.my-subscriptions-hero-art {
+  width: 280px;
+  height: 230px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.my-subscriptions-hero-circle {
+  width: 185px;
+  height: 185px;
+  background: linear-gradient(145deg, #f8cba9, #e87524);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 95px;
+  box-shadow: 0 20px 40px rgba(174, 89, 34, 0.17);
+}
+
+.my-hero-floating {
+  position: absolute;
+  background: white;
+  padding: 10px 13px;
+  color: #995322;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 25px;
+  box-shadow: 0 6px 20px rgba(70, 45, 20, 0.08);
+}
+
+.my-hero-floating.one {
+  top: 18px;
+  right: -5px;
+}
+
+.my-hero-floating.two {
+  bottom: 15px;
+  left: -10px;
+}
+
+.my-subscriptions-container {
+  max-width: 1150px;
+  width: 92%;
+  margin: 48px auto;
+}
+
+.my-subscriptions-loading {
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.subscription-loader {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.my-subscriptions-loading h3 {
+  margin: 5px;
+}
+
+.my-subscriptions-loading p {
+  color: #81746a;
+  font-size: 13px;
+}
+
+.my-subscriptions-message {
+  background: #fff0e4;
+  color: #a64e16;
+  border: 1px solid #f4d9c2;
+  border-radius: 9px;
+  padding: 14px 17px;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.my-subscriptions-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.my-subscriptions-welcome > div > span,
+.my-subscriptions-heading > div > span {
+  color: #d16a26;
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  font-weight: 800;
+}
+
+.my-subscriptions-welcome h2 {
+  margin: 8px 0 5px;
+  font-size: 27px;
+}
+
+.my-subscriptions-welcome p {
+  margin: 0;
+  color: #81746a;
+  font-size: 13px;
+}
+
+.my-subscriptions-refresh {
+  background: white;
+  color: #d66a20;
+  border: 1px solid #e87524;
+  padding: 11px 17px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.my-subscriptions-refresh:hover {
+  background: #fff1e6;
+}
+
+.my-subscription-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 48px;
+}
+
+.my-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  border: 1px solid #f0e3d8;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 7px 20px rgba(70, 45, 20, 0.035);
+}
+
+.my-stat-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: #fff0e3;
+  border-radius: 13px;
+  font-size: 22px;
+}
+
+.my-stat-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.my-stat-card small {
+  color: #81746a;
+  font-size: 11px;
+}
+
+.my-stat-card strong {
+  font-size: 25px;
+  color: #30251f;
+}
+
+.my-subscriptions-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.my-subscriptions-heading h2 {
+  font-size: 25px;
+  margin: 7px 0 0;
+}
+
+.my-add-plan-button {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 9px;
+  background: #e87524;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.my-add-plan-button:hover {
+  background: #c95c13;
+  transform: translateY(-2px);
+}
+
+/* EMPTY STATE */
+
+.my-subscriptions-empty {
+  padding: 55px 25px;
+  background: white;
+  border: 1px solid #f0e3d8;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(70, 45, 20, 0.04);
+}
+
+.empty-food-icon {
+  width: 85px;
+  height: 85px;
+  display: grid;
+  place-items: center;
+  background: #fff0e3;
+  border-radius: 50%;
+  font-size: 42px;
+  margin: 0 auto 18px;
+}
+
+.my-subscriptions-empty > span {
+  color: #d16a26;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.my-subscriptions-empty h2 {
+  font-size: 26px;
+  margin: 12px 0;
+}
+
+.my-subscriptions-empty p {
+  color: #81746a;
+  max-width: 540px;
+  margin: 0 auto 25px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.my-subscriptions-empty a {
+  display: inline-block;
+  background: #e87524;
+  color: white;
+  padding: 13px 22px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.my-subscriptions-empty a:hover {
+  background: #c95c13;
+}
+
+/* SUBSCRIPTION CARD */
+
+.my-subscription-card {
+  background: white;
+  border: 1px solid #f0e3d8;
+  border-radius: 17px;
+  padding: 26px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px rgba(70, 45, 20, 0.045);
+}
+
+.my-subscription-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f0e5dc;
+}
+
+.my-subscription-label {
+  color: #d16a26;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+}
+
+.my-plan-title h3 {
+  font-size: 25px;
+  margin: 8px 0 5px;
+}
+
+.my-plan-title p {
+  color: #d66a20;
+  font-size: 17px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.my-subscription-status,
+.my-meal-status {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: capitalize;
+  white-space: nowrap;
+  background: #f2ece7;
+  color: #725d4d;
+}
+
+.status-active {
+  background: #e6f5e9;
+  color: #28743b;
+}
+
+.status-completed {
+  background: #e9efff;
+  color: #3c5a9a;
+}
+
+.status-cancelled {
+  background: #ffe9e7;
+  color: #b34237;
+}
+
+.status-pending {
+  background: #fff3d9;
+  color: #92651c;
+}
+
+.status-default {
+  background: #f2ece7;
+  color: #725d4d;
+}
+
+.my-subscription-details {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  padding: 22px 0;
+  border-bottom: 1px solid #f0e5dc;
+}
+
+.my-subscription-details div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.my-subscription-details span {
+  color: #8b796c;
+  font-size: 11px;
+}
+
+.my-subscription-details strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.payment-status-text {
+  text-transform: capitalize;
+}
+
+/* COOK DETAILS */
+
+.my-subscription-cook {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #fff8f2;
+  border: 1px solid #f2e5d9;
+  border-radius: 12px;
+  padding: 17px;
+  margin: 20px 0;
+}
+
+.my-cook-avatar {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffe8d5;
+  font-size: 27px;
+}
+
+.my-subscription-cook > div:last-child > span {
+  color: #d16a26;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.my-subscription-cook h4 {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.my-subscription-cook p {
+  color: #81746a;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* MEAL SCHEDULE */
+
+.my-subscription-meals {
+  padding-top: 5px;
+}
+
+.my-meals-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.my-meals-heading > div > span {
+  color: #d16a26;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.my-meals-heading h4 {
+  font-size: 18px;
+  margin: 5px 0 0;
+}
+
+.my-meal-count {
+  color: #a15b2e;
+  background: #fff0e4;
+  padding: 7px 12px;
+  border-radius: 25px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.my-subscription-schedule {
+  display: grid;
+  gap: 10px;
+}
+
+.my-schedule-row {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr 0.7fr 0.8fr auto;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: #fffdfb;
+  border: 1px solid #f0e5dc;
+  border-radius: 11px;
+}
+
+.my-schedule-date,
+.my-schedule-meal {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.my-schedule-date > span,
+.my-schedule-meal > span {
+  font-size: 18px;
+}
+
+.my-schedule-date strong,
+.my-schedule-meal strong {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.my-schedule-quantity,
+.my-schedule-price {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.my-schedule-quantity small,
+.my-schedule-price small {
+  color: #8b796c;
+  font-size: 10px;
+}
+
+.my-schedule-quantity strong,
+.my-schedule-price strong {
+  font-size: 12px;
+}
+
+.my-subscription-no-meals {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  background: #fff8f2;
+  border-radius: 10px;
+}
+
+.my-subscription-no-meals span {
+  font-size: 25px;
+}
+
+.my-subscription-no-meals p {
+  color: #81746a;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .subscription-hero {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .subscription-hero-art {
+    flex-basis: 290px;
+  }
+
+  .hero-food-circle {
+    width: 210px;
+    height: 210px;
+  }
+
+  .hero-food-circle span {
+    font-size: 110px;
+  }
+
+  .plans-grid {
+    gap: 15px;
+  }
+
+  .plan-card {
+    padding: 28px 20px 22px;
+  }
+
+  .my-subscriptions-hero {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .my-schedule-row {
+    grid-template-columns: 1fr 1.5fr 0.6fr 0.7fr;
+  }
+
+  .my-schedule-row .my-meal-status {
+    grid-column: 2 / -1;
+    justify-self: start;
+  }
+}
+
+@media (max-width: 700px) {
+  .subscription-hero,
+  .my-subscriptions-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 55px 23px 35px;
+  }
+
+  .subscription-hero-art {
+    align-self: center;
+    flex-basis: auto;
+    width: 100%;
+    height: 245px;
+  }
+
+  .hero-food-circle {
+    width: 185px;
+    height: 185px;
+  }
+
+  .hero-food-circle span {
+    font-size: 95px;
+  }
+
+  .note-one {
+    right: 5px;
+  }
+
+  .note-two {
+    left: 5px;
+  }
+
+  .plans-section {
+    padding: 55px 18px;
+  }
+
+  .plans-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    max-width: 440px;
+    margin: auto;
+  }
+
+  .plan-card {
+    padding: 30px 25px 25px;
+  }
+
+  .plan-description {
+    min-height: auto;
+  }
+
+  .subscription-builder {
+    padding: 55px 13px;
+  }
+
+  .subscription-container {
+    padding: 23px 16px;
+  }
+
+  .progress-step p {
+    font-size: 10px;
+  }
+
+  .progress-step span {
+    width: 34px;
+    height: 34px;
+  }
+
+  .progress-step::before {
+    top: 16px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .my-subscriptions-hero-art {
+    align-self: center;
+    height: 190px;
+  }
+
+  .my-subscriptions-hero-circle {
+    width: 155px;
+    height: 155px;
+    font-size: 75px;
+  }
+
+  .my-subscriptions-container {
+    margin: 30px auto;
+  }
+
+  .my-subscription-stats {
+    gap: 10px;
+  }
+
+  .my-stat-card {
+    padding: 14px 10px;
+    gap: 8px;
+  }
+
+  .my-stat-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 17px;
+  }
+
+  .my-stat-card small {
+    font-size: 9px;
+  }
+
+  .my-stat-card strong {
+    font-size: 20px;
+  }
+
+  .my-subscription-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .my-subscription-card {
+    padding: 18px;
+  }
+
+  .my-schedule-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+  }
+
+  .my-schedule-row .my-meal-status {
+    grid-column: auto;
+    justify-self: start;
+  }
+}
+
+@media (max-width: 450px) {
+  .subscription-hero h1 {
+    font-size: 43px;
+  }
+
+  .subscription-progress {
+    margin-bottom: 30px;
+  }
+
+  .progress-step p {
+    font-size: 9px;
+  }
+
+  .meals-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .meal-choice img,
+  .meal-image-placeholder {
+    height: 105px;
+  }
+
+  .meal-choice-content {
+    padding: 10px;
+  }
+
+  .meal-choice h4 {
+    font-size: 12px;
+  }
+
+  .meal-choice p {
+    font-size: 10px;
+  }
+
+  .meal-choice-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .selected-cook-info {
+    flex-wrap: wrap;
+  }
+
+  .cook-info-location {
+    width: 100%;
+    margin-left: 40px;
+  }
+
+  .review-plan-highlight {
+    flex-wrap: wrap;
+  }
+
+  .review-plan-highlight > strong {
+    width: 100%;
+    margin-left: 70px;
+  }
+
+  .my-subscriptions-welcome,
+  .my-subscriptions-heading {
+    align-items: flex-start;
+  }
+
+  .my-subscriptions-welcome {
+    flex-direction: column;
+  }
+
+  .my-subscriptions-heading {
+    flex-direction: column;
+  }
+
+  .my-subscription-card-header {
+    align-items: flex-start;
+  }
+
+  .my-plan-title h3 {
+    font-size: 21px;
+  }
+
+  .my-subscription-status {
+    font-size: 10px;
+  }
+
+  .my-subscription-details {
+    gap: 18px 10px;
+  }
+
+  .my-schedule-row {
+    grid-template-columns: 1fr 1fr;
+    padding: 12px;
+  }
+
+  .my-schedule-meal {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .my-schedule-row .my-meal-status {
+    grid-column: 1 / -1;
+  }
+
+  .my-subscription-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .my-stat-card {
+    padding: 15px;
+  }
+}
+
+.custom-price-note {
+  color: #e87524;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.meal-selection-progress {
+  margin: 24px 0;
+  padding: 18px;
+  background: #fff8f1;
+  border: 1px solid #f2dfce;
+  border-radius: 14px;
+}
+
+.meal-selection-progress > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.meal-selection-progress strong {
+  color: #49372b;
+}
+
+.meal-selection-progress span {
+  color: #e87524;
+}
+
+.meal-progress-track {
+  width: 100%;
+  height: 8px;
+  overflow: hidden;
+  background: #f0dfd1;
+  border-radius: 20px;
+}
+
+.meal-progress-fill {
+  height: 100%;
+  background: #e87524;
+  border-radius: 20px;
+  transition: width 0.25s ease;
+}
+
+.review-total {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.review-total > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.review-total .final-price {
+  padding-top: 14px;
+  border-top: 1px solid #ead9ca;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Explore Subscription Updates */
+
+.subscriptions-page {
+  background: #fffaf5;
+  min-height: 100vh;
+  color: #49372b;
+}
+
+.subscriptions-hero {
+  background: linear-gradient(120deg, #fff0df, #ffe2c4);
+  padding: 65px 7%;
+}
+
+.subscriptions-hero-content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.subscriptions-tag,
+.subscription-small-label {
+  color: #e87524;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.subscriptions-hero h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 15px 0;
+}
+
+.subscriptions-hero p {
+  max-width: 600px;
+  line-height: 1.7;
+  color: #765d4a;
+}
+
+.subscription-hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 24px;
+  font-size: 14px;
+}
+
+.subscriptions-container {
+  max-width: 1150px;
+  width: 92%;
+  margin: 45px auto;
+}
+
+.subscription-page-heading,
+.subscription-section-heading {
+  margin-bottom: 25px;
+}
+
+.subscription-page-heading h2,
+.subscription-section-heading h2 {
+  margin: 8px 0;
+  font-size: 28px;
+}
+
+.subscription-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.subscription-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px;
+  border-radius: 12px;
+  background: #f5eee7;
+  color: #927d6c;
+}
+
+.subscription-step span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: white;
+  font-weight: 700;
+}
+
+.subscription-step.active {
+  background: #ffead8;
+  color: #c65c19;
+}
+
+.subscription-step.active span {
+  background: #e87524;
+  color: white;
+}
+
+.subscription-step p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.subscription-message {
+  background: #fff0df;
+  border: 1px solid #f2d2b5;
+  color: #874719;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.subscription-plan-grid,
+.subscription-cook-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.subscription-plan-card,
+.subscription-cook-card {
+  background: white;
+  border: 1px solid #f0dfd0;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(85, 53, 25, 0.05);
+}
+
+.subscription-plan-icon,
+.subscription-cook-icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.subscription-duration {
+  color: #e87524;
+  font-size: 25px;
+  font-weight: 800;
+  margin: 18px 0 8px;
+}
+
+.subscription-benefit,
+.custom-price-note {
+  font-size: 13px;
+  color: #846d5a;
+  line-height: 1.6;
+}
+
+.custom-price-note {
+  color: #e87524;
+  font-weight: 700;
+  margin: 12px 0 18px;
+}
+
+.subscription-primary-btn {
+  background: #e87524;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.subscription-primary-btn:hover {
+  background: #c85d17;
+}
+
+.subscription-primary-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.subscription-plan-card .subscription-primary-btn,
+.subscription-cook-card .subscription-primary-btn {
+  width: 100%;
+}
+
+.subscription-cook-city {
+  display: block;
+  color: #e87524;
+  font-size: 13px;
+  margin: 12px 0;
+}
+
+.subscription-cook-description {
+  color: #846d5a;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 45px;
+}
+
+.subscription-back-btn {
+  border: 1px solid #e87524;
+  background: white;
+  color: #d5651c;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.subscription-section {
+  margin-top: 35px;
+}
+
+.meal-selection-progress {
+  margin: 24px 0;
+  padding: 18px;
+  background: #fff3e8;
+  border: 1px solid #f2dfce;
+  border-radius: 14px;
+}
+
+.meal-selection-progress > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.meal-selection-progress span {
+  color: #e87524;
+  font-weight: 700;
+}
+
+.meal-progress-track {
+  height: 8px;
+  overflow: hidden;
+  background: #f0dfd1;
+  border-radius: 20px;
+}
+
+.meal-progress-fill {
+  height: 100%;
+  background: #e87524;
+  border-radius: 20px;
+  transition: width 0.25s ease;
+}
+
+.daily-meal-card {
+  margin: 25px 0;
+  padding: 20px;
+  background: white;
+  border: 1px solid #f0dfd0;
+  border-radius: 16px;
+}
+
+.daily-meal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.meal-selected-label {
+  color: #27804d;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.subscription-meal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.subscription-meal-card {
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+  padding: 0;
+  background: white;
+  border: 1px solid #eadbce;
+  border-radius: 13px;
+  cursor: pointer;
+}
+
+.subscription-meal-card.selected {
+  border: 2px solid #e87524;
+  background: #fff8f1;
+}
+
+.subscription-meal-card img,
+.subscription-meal-placeholder {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.subscription-meal-placeholder {
+  display: grid;
+  place-items: center;
+  background: #fff0df;
+  font-size: 42px;
+}
+
+.subscription-meal-info {
+  padding: 13px;
+}
+
+.subscription-meal-info h4 {
+  margin: 0 0 7px;
+}
+
+.subscription-meal-info p {
+  color: #846d5a;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.subscription-meal-info strong {
+  color: #e87524;
+}
+
+.meal-select-indicator {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e87524;
+  color: white;
+  font-weight: 700;
+}
+
+.subscription-selection-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px;
+  background: #fff0df;
+  border-radius: 12px;
+  margin: 22px 0;
+}
+
+.subscription-selection-total strong {
+  color: #e87524;
+  font-size: 20px;
+}
+
+.subscription-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.subscription-review-card {
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #f0dfd0;
+  background: white;
+}
+
+.subscription-review-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f0dfd0;
+}
+
+.subscription-review-top span {
+  color: #e87524;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.subscription-review-top h3 {
+  margin: 8px 0;
+}
+
+.review-meals-heading {
+  margin: 25px 0 15px;
+}
+
+.subscription-review-meal {
+  display: grid;
+  grid-template-columns: 75px 1fr auto;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #f3e9e0;
+  font-size: 14px;
+}
+
+.subscription-review-meal span:last-child {
+  color: #e87524;
+  font-weight: 700;
+}
+
+.review-total {
+  max-width: 420px;
+  margin: 25px 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.review-total > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.review-total .final-price {
+  padding-top: 14px;
+  border-top: 1px solid #ead9ca;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.final-price strong {
+  color: #e87524;
+}
+
+.subscription-payment-note {
+  background: #fff8f1;
+  color: #846d5a;
+  padding: 13px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 22px;
+}
+
+.subscription-success-actions {
+  margin-top: 20px;
+}
+
+.subscription-success-actions a {
+  color: #e87524;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.subscription-loading,
+.subscription-empty {
+  padding: 25px;
+  text-align: center;
+  color: #846d5a;
+}
+
+@media (max-width: 768px) {
+  .subscription-plan-grid,
+  .subscription-cook-grid,
+  .subscription-meal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .subscription-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .subscription-review-top {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .subscription-plan-grid,
+  .subscription-cook-grid,
+  .subscription-meal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .subscriptions-hero {
+    padding: 45px 6%;
+  }
+
+  .subscription-navigation {
+    flex-direction: column;
+  }
+
+  .subscription-navigation button {
+    width: 100%;
+  }
+
+  .subscription-review-meal {
+    grid-template-columns: 55px 1fr auto;
+    font-size: 12px;
+  }
+}
+/* Subscription Review - Price Summary Alignment */
+
+.subscription-review-card .review-total {
+  width: 100%;
+  max-width: 420px;
+  margin: 25px 0 0 auto;
+  padding: 20px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.subscription-review-card .review-total > div {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 0;
+}
+
+.subscription-review-card .review-total span {
+  color: #75685e;
+  font-size: 14px;
+}
+
+.subscription-review-card .review-total strong {
+  color: #30251f;
+  font-size: 15px;
+}
+
+.subscription-review-card .review-total .final-price {
+  border-top: 1px solid #ead9ca;
+  margin-top: 8px;
+  padding-top: 18px;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.subscription-review-card .review-total .final-price strong {
+  color: #e87524;
+  font-size: 23px;
+}
+
+@media (max-width: 520px) {
+  .subscription-review-card .review-total {
+    max-width: 100%;
+  }
+}
+/* Review - Price Summary Alignment */
+.review-total {
+  width: 100%;
+  max-width: 420px;
+  margin: 25px 0 0 auto;
+  padding-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.review-total > div,
+.review-total > p {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin: 0;
+  padding: 12px 0;
+}
+
+.review-total .final-price {
+  border-top: 1px solid #ead9c9;
+  margin-top: 8px;
+  padding-top: 16px;
+  font-size: 19px;
+  font-weight: 700;
+  color: #d9651b;
+}
+
+/* Custom Subscription Duration */
+
+.custom-duration-input {
+  width: 100%;
+  margin: 15px 0;
+  text-align: left;
+}
+
+.custom-duration-input label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #574333;
+}
+
+.custom-duration-input input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #e6cbb5;
+  border-radius: 8px;
+  background: #fffdf9;
+  color: #493729;
+  font-size: 15px;
+  outline: none;
+}
+
+.custom-duration-input input:focus {
+  border-color: #e87524;
+  box-shadow: 0 0 0 3px rgba(232, 117, 36, 0.12);
+}
+
+.custom-duration-input .subscription-duration {
+  margin-top: 12px;
+}
+
+.subscription-primary-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Custom Duration Input */
+
+.custom-duration-input {
+  width: 100%;
+  margin: 15px 0;
+  text-align: left;
+}
+
+.custom-duration-input label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #574333;
+}
+
+.custom-duration-input input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #e6cbb5;
+  border-radius: 8px;
+  background: #fffdf9;
+  color: #493729;
+  font-size: 15px;
+  outline: none;
+}
+
+.custom-duration-input input:focus {
+  border-color: #e87524;
+  box-shadow: 0 0 0 3px rgba(232, 117, 36, 0.12);
+}
+
+/* Meal Quantity Controls */
+
+.meal-quantity-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.meal-quantity-control button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #e87524;
+  border-radius: 8px;
+  background: #fff8f1;
+  color: #d9651b;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.meal-quantity-control button:hover:not(:disabled) {
+  background: #e87524;
+  color: white;
+}
+
+.meal-quantity-control button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.meal-quantity-control strong {
+  min-width: 22px;
+  text-align: center;
+  color: #493729;
+  font-size: 16px;
+}
+
+.subscription-primary-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   HOMEFEAST - PREMIUM MEAL CARD DESIGN
+   Final overrides for Explore Subscriptions
+========================================= */
+
+.subscriptions-page .subscription-meal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.subscriptions-page .subscription-meal-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
+  background: #ffffff;
+  border: 1px solid #eee0d4;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 5px 18px rgba(75, 48, 27, 0.055);
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.subscriptions-page .subscription-meal-card:hover {
+  transform: translateY(-5px);
+  border-color: #e87524;
+  box-shadow: 0 12px 28px rgba(75, 48, 27, 0.11);
+}
+
+.subscriptions-page .subscription-meal-card.selected {
+  border: 2px solid #e87524;
+  background: #fffaf5;
+  box-shadow: 0 8px 25px rgba(232, 117, 36, 0.12);
+}
+
+/* Food image */
+
+.subscriptions-page .subscription-meal-card img,
+.subscriptions-page .subscription-meal-placeholder {
+  display: block;
+  width: 100%;
+  height: 190px;
+  min-height: 190px;
+  object-fit: cover;
+  object-position: center;
+  border: none;
+  border-radius: 0;
+  background: #fff0df;
+}
+
+.subscriptions-page .subscription-meal-placeholder {
+  display: grid;
+  place-items: center;
+  font-size: 48px;
+}
+
+/* Meal details */
+
+.subscriptions-page .subscription-meal-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 17px 17px 10px;
+}
+
+.subscriptions-page .subscription-meal-info h4 {
+  color: #38291f;
+  font-size: 16px;
+  font-weight: 750;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+.subscriptions-page .subscription-meal-info p {
+  color: #88776a;
+  font-size: 12px;
+  line-height: 1.65;
+  margin: 0 0 13px;
+  min-height: 40px;
+}
+
+.subscriptions-page .subscription-meal-info strong {
+  color: #df7028;
+  font-size: 17px;
+  font-weight: 800;
+  margin-top: auto;
+}
+
+/* Quantity control - clean joined box */
+
+.subscriptions-page .meal-quantity-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0;
+  width: calc(100% - 34px);
+  min-height: 46px;
+  margin: 5px 17px 17px;
+  padding: 5px;
+  background: #fff3e8;
+  border: 1px solid #f3dfce;
+  border-radius: 12px;
+}
+
+/* Remove unwanted lines and default button styles */
+
+.subscriptions-page .meal-quantity-control button {
+  appearance: none;
+  -webkit-appearance: none;
+  display: grid;
+  place-items: center;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 9px;
+  outline: none;
+  box-shadow: none;
+  background: #ffffff;
+  color: #d9651b;
+  font-family: inherit;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.subscriptions-page .meal-quantity-control button:hover:not(:disabled) {
+  background: #e87524;
+  color: #ffffff;
+}
+
+.subscriptions-page .meal-quantity-control button:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+/* Quantity number */
+
+.subscriptions-page .meal-quantity-control strong {
+  flex: 1;
+  min-width: 25px;
+  padding: 0 8px;
+  text-align: center;
+  color: #49372b;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 34px;
+}
+
+/* Selection total */
+
+.subscriptions-page .subscription-selection-total {
+  align-items: center;
+  gap: 15px;
+  padding: 19px 22px;
+  border: 1px solid #f2dfce;
+  border-radius: 14px;
+  background: #fff3e8;
+}
+
+.subscriptions-page .subscription-selection-total span {
+  color: #655044;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.subscriptions-page .subscription-selection-total strong {
+  color: #df7028;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .subscriptions-page .subscription-meal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .subscriptions-page .subscription-meal-card img,
+  .subscriptions-page .subscription-meal-placeholder {
+    height: 175px;
+    min-height: 175px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 520px) {
+  .subscriptions-page .subscription-meal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .subscriptions-page .subscription-meal-card img,
+  .subscriptions-page .subscription-meal-placeholder {
+    height: 125px;
+    min-height: 125px;
+  }
+
+  .subscriptions-page .subscription-meal-info {
+    padding: 12px 11px 8px;
+  }
+
+  .subscriptions-page .subscription-meal-info h4 {
+    font-size: 13px;
+  }
+
+  .subscriptions-page .subscription-meal-info p {
+    font-size: 10px;
+    min-height: 48px;
+  }
+
+  .subscriptions-page .subscription-meal-info strong {
+    font-size: 15px;
+  }
+
+  .subscriptions-page .meal-quantity-control {
+    width: calc(100% - 22px);
+    margin: 5px 11px 12px;
+    min-height: 40px;
+  }
+
+  .subscriptions-page .meal-quantity-control button {
+    flex-basis: 30px;
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
+  }
+
+  .subscriptions-page .meal-quantity-control strong {
+    font-size: 14px;
+    line-height: 30px;
+  }
+
+  .subscriptions-page .subscription-selection-total {
+    padding: 15px;
+  }
+}
+
+.my-skip-meal-button {
+  padding: 9px 16px;
+  border: 1px solid #e87524;
+  border-radius: 9px;
+  background: #fff7f0;
+  color: #d96519;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.my-skip-meal-button:hover {
+  background: #e87524;
+  color: white;
+}
+
+.my-skip-meal-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
